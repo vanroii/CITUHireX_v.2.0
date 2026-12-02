@@ -1375,9 +1375,17 @@ a.list-item:hover {
 
 .reg-actions {
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
   gap: 12px;
-  margin-top: 4px
+  margin-top: 8px
+}
+
+.reg-btns {
+  display: flex;
+  gap: 12px;
+  margin-left: auto
 }
 
 .auth-m {

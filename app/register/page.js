@@ -137,10 +137,12 @@ export default function RegisterPage() {
           )}
 
           <div className="reg-actions">
-            <Link href="/login" className="btn ghost">Cancel</Link>
-            <button className="btn primary" disabled={busy || !allowed}>{busy ? 'Creating account…' : role === 'company' ? 'Submit for verification' : 'Create account'}</button>
+            <p className="muted small">Already have an account? <Link href="/login" className="auth-link">Log in</Link></p>
+            <div className="reg-btns">
+              <Link href="/login" className="btn ghost">Cancel</Link>
+              <button className="btn primary" disabled={busy || !allowed}>{busy ? 'Creating account…' : role === 'company' ? 'Submit for verification' : 'Create account'}</button>
+            </div>
           </div>
-          <p className="muted small" style={{ marginTop: 18 }}>Already have an account? <Link href="/login" className="auth-link">Log in</Link></p>
         </form>
       </div>
     </div>
