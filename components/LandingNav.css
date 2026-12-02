@@ -1,0 +1,66 @@
+.lp-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 92px;
+  z-index: 50;
+  background: rgba(18, 12, 13, .88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.lp-nav-inner {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 58px;
+}
+
+.lp-links {
+  display: flex;
+  gap: 36px;
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, .85);
+}
+
+.lp-links a:hover {
+  color: #fff;
+}
+
+.lp-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 15px;
+}
+
+.lp-actions .login {
+  font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .lp-links {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .lp-nav {
+    height: 72px;
+  }
+
+  .lp-nav-inner {
+    padding: 0 20px;
+  }
+
+  .lp-actions .login {
+    display: none;
+  }
+}
