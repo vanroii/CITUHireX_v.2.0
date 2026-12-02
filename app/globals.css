@@ -1144,7 +1144,19 @@ a.list-item:hover {
 .auth {
   min-height: 100vh;
   display: flex;
-  flex-direction: column
+  flex-direction: column;
+  position: relative;
+  isolation: isolate
+}
+
+.auth::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url('/auth-bg.jpg') center/cover no-repeat;
+  opacity: .3;
+  pointer-events: none;
+  z-index: -1
 }
 
 .auth-nav {
